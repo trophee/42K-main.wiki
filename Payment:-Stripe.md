@@ -9,6 +9,8 @@
 
 * Test card numbers: https://stripe.com/docs/testing
 
-* Dashboard
-For tests: https://dashboard.stripe.com/test/dashboard
-For prod: *** (need to validate account first)
+### Dashboard
+* For tests: https://dashboard.stripe.com/test/dashboard
+* For prod: *** (need to validate account first)
+* Email customer receipt: https://dashboard.stripe.com/previews/emails/customers/receipt
+
