@@ -1,24 +1,26 @@
 # How to deploy the project - Locally
 
-## Set up
+## Installation
 ### Data base
 Install PostgresSQL
 * Create user: `$ create user -s -r postgres`
 * Create database: `$ sudo -i -u postgres`, `createdb 'forty-two-k'`
 
-## Up
+
+
+## Running Up
 * Launch Database (PostgreSQL). Running on port 5432
 * Launch Terminal
 
 Start a virtual environment:
 * Go to the project directory root: `$ cd 42K`
 * Create a venv: `$ virtualenv venv`
-
-> venv is using which version of python?
-> shoud mention the version? `$ virtualenv -p /usr/bin/python0.0 venv`
-> what version of python use our host AWB EB?
-
 * Activate: `$ source venv/bin/activate` 
+
+>   venv is using which version of python?
+>   shoud mention the version? `$ virtualenv -p /usr/bin/python0.0 venv`
+>   what version of python use our host AWB EB?
+
 * Install the packages in the venv: `$ pip install -r requirements.txt`
 
 >    Error: pg_config executable not found.
@@ -30,9 +32,12 @@ Start a virtual environment:
      Command "python setup.py egg_info" failed with error code 1 in /private/var/folders/_y/srjb6gp10nb1sg5jy3kh0cg80000gn/T/pip-build-6p3eh8_w/psycopg2
 
 
-Migrate DB?
-* migrate
-* 
+Migrate DB
+* Make migrations: `$ python manage.py makemigrations` (no need if migrations has been done and commit in github). It will create migration files, such as `0003_auto.py` in folder `{modulename}/migrations`
+* Run the migrations: `$ python manage.py migrate` (every time the DB schema changed)
+
+Create Django superuser:
+* `python manage.py createsuperuser` (only the first time, for a new DB)
 
 Start the server
 * Start the server `python manage.py runserver`
@@ -51,6 +56,8 @@ Notes:
 
 
 
+
 ## Shut down
-Stop the server: `Control + C`
-Stop the venv: `$ deactivate`
+* Stop the server: `Control + C`
+* Stop the venv: `$ deactivate`
+* Stop the DB
