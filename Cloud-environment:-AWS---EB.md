@@ -2,9 +2,11 @@
 
 ## Create a source bundle for EB
 
+???
 
 ## Set up EB (first time)
 Log-in to AWS admin console. Then go to Elastic Beanstalk.
+EB is composed of `Applications` (42k), composed of `Environments` (dev, prod..).
 
 Create `New environment`
 * Choose: `Web server environment > Create web server`
