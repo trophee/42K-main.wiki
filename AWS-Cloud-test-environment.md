@@ -1,0 +1,53 @@
+# How to deploy the app on AWS EB
+
+## Create a source bundle for EB
+
+
+## Set up EB (first time)
+Log-in to AWS admin console. Then go to Elastic Beanstalk.
+
+Create `New environment`
+* Choose: `Web server environment > Create web server`
+
+Set `Permissions`
+* Choose a profile name: `aws-elastickbeanstalk-ec2-role (default)` (??)
+
+Select the `Environment type`
+* Predefined configuration: `Python`
+* Type: `Single instance` (for dev) and `Load balancing, auto scaling` (for prod)
+
+Application version
+* Select: `upload your own` and `choose file`. Browse for the source Bundle
+
+Environment information
+* Input `Environment name`, `URL` and `description`
+
+Additional resources
+* Create an RDS DB instance (yes or no ??)
+
+Configuration details
+* `instance type` = `t1.micro` (smallest instance for dev)
+* `EC2 key pair` = ?????
+* `email address` = `aws@42k.photos` (for notification)
+
+Root volume (boot device) ???
+
+Specify `Environment tags` ???
+
+Review and click `launch`
+
+
+## Set up RDB
+
+
+## Take DB snapshot
+
+## Deploy to EB
+as dev
+
+### Make production version
+switch
+load balancing
+instance type 
+..
+ 
