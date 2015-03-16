@@ -8,3 +8,7 @@
 * Test Public Key: pk_test_s1sUBNuzYh6KFxhBcZAnq9En
 
 * Test card numbers: https://stripe.com/docs/testing
+
+* Dashboard
+For tests: https://dashboard.stripe.com/test/dashboard
+For prod: *** (need to validate account first)
