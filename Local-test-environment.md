@@ -17,9 +17,9 @@ Start a virtual environment:
 * Create a venv: `$ virtualenv venv`
 * Activate: `$ source venv/bin/activate` 
 
->   venv is using which version of python?
->   shoud mention the version? `$ virtualenv -p /usr/bin/python0.0 venv`
->   what version of python use our host AWB EB?
+>   venv is using which version of python by default?
+>   what version of python use our host AWB EB? AWS Elastic Beanstalk will create an environment running Python 2.7 on 64bit Amazon Linux 2014.09 v1.2.0.
+>   shoud mention the version? `$ virtualenv -p /usr/bin/python2.7 venv`
 
 * Install the packages in the venv: `$ pip install -r requirements.txt`
 
