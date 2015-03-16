@@ -38,7 +38,9 @@ Notes:
 * Admin console: `http://localhost:8000/admin`
 
 
-
+## Static files
+* `python manage.py collectstatic`
+(http://www.caktusgroup.com/blog/2014/11/10/Using-Amazon-S3-to-store-your-Django-sites-static-and-media-files/)
 
 ## Shut down
 * Stop the server: `Control + C`
