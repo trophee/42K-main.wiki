@@ -39,8 +39,10 @@ Review and click `launch`
 
 ## Set up RDB
 
+## Static files bucket
 
-## Take DB snapshot
+## Photos bucket
+
 
 ## Deploy to EB
 as dev
@@ -50,4 +52,6 @@ switch
 load balancing
 instance type 
 ..
+
+## Take DB snapshot
  
