@@ -29,6 +29,7 @@ Migrate DB
 
 Create Django superuser:
 * `python manage.py createsuperuser` (only the first time, for a new DB) or `createsu`
+* `python manage.py createfacebook`
 
 Start the server
 * Start the server `python manage.py runserver`. Website should be running at `http://localhost:8000/`
