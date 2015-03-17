@@ -28,7 +28,7 @@ Migrate DB
 * Run the migrations: `$ python manage.py migrate` (every time the DB schema changed)
 
 Create Django superuser:
-* `python manage.py createsuperuser` (only the first time, for a new DB)
+* `python manage.py createsuperuser` (only the first time, for a new DB) or `createsu`
 
 Start the server
 * Start the server `python manage.py runserver`. Website should be running at `http://localhost:8000/`
@@ -46,3 +46,7 @@ Notes:
 * Stop the server: `Control + C`
 * Stop the venv: `$ deactivate`
 * Stop the DB
+
+Erase DB
+* `dropdb forty_two_k`
+* 
