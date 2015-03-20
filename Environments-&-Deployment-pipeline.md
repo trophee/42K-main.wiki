@@ -7,27 +7,27 @@ proposal:
 
 ### Set-up
 ### IPs
-DEV: localhost:8000
-STAGE: stage.42-k.com (?) (need to set up subdomain and AWS Route 56 to point to EB instance)
-PROD: www.42-k.com
+* DEV: localhost:8000
+* STAGE: stage.42-k.com (?) (need to set up subdomain and AWS Route 56 to point to EB instance)
+* PROD: www.42-k.com
 
 ### Facebook
-DEV: Test App 42K-DEV
-STAGE: Test App 42K-STAGE
-PROD: App (need to apply to change from testing to production)
+* DEV: Test App 42K-DEV
+* STAGE: Test App 42K-STAGE
+* PROD: App (need to apply to change from testing to production)
 
 ### Stripe
-DEV and STAGE: Testing
-PROD: Live (need to apply for a verified account)
+* DEV and STAGE: Testing
+* PROD: Live (need to apply for a verified account)
 
 ### Static files
-DEV: ?
-STAGE:
-PROD: S3 bucket, collectstatic (okay)
+* DEV: ?
+* STAGE:
+* PROD: S3 bucket, collectstatic (okay)
 
 ### DB
-DEV: on Local (okay)
-STAGE: (need to duplicate production DB to stage DB frequently)
-PROD: on AWS RDB (okay)
+* DEV: on Local (okay)
+* STAGE: (need to duplicate production DB to stage DB frequently)
+* PROD: on AWS RDB (okay)
 
 ### Other??
