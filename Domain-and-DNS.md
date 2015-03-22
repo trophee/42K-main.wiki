@@ -7,7 +7,7 @@
 * http://www.namecheap.com, 2-steps verification login.
 * Domain: 42-k.com, WhoisGuard enabled, Auto-Renew enabled, Registrar Lock.
 * DNS Setup: "Specify Customs DNS Servers (Your own DNS Servers)": 1/ `ns-1047.awsdns-02.org`, 2/ `ns-1943.awsdns-50.co.uk`, 3/ `ns-230.awsdns-28.com`, 4/ `ns-874.awsdns-45.net` [Values from AWS Route 53]
-* eMail set-up: NO?
+* eMail set-up: Not set up.
 
 
 ## DNS Config
@@ -25,3 +25,5 @@ Create new `Record set`:
 * Name: **stage.42-k.com**, Type: CNAME, Alias: No, Value: `42k-STAGE.elasticbeanstalk.com` (i.e. the URL of the EB staging environment)
 
 Create new `Health Check` on `www.42-k.com:80` (optional)
+
+Geo restriction (Geoblocking): Not set up.
