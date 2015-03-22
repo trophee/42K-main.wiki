@@ -26,4 +26,6 @@ Create new `Record set`:
 
 Create new `Health Check` on `www.42-k.com:80` (optional)
 
-Geo restriction (Geoblocking): Not set up.
+## CDN Content delivery network
+* CloudFront (aws.amazon.com/cloudfront/): Not set up
+* Geo restriction (Geoblocking): Not set up
