@@ -21,7 +21,7 @@ Start a virtual environment:
 Error: pg_config executable not found.
 * If missing pg_config into your path?
 * Check: `$ echo $PATH`
-* Find path: Open PLSQL to find path and add `PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin`
+* Find path: Open PLSQL to find path and add `PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin` or permanently in `.bash_profile`
 
 Migrate DB
 * Make migrations: `$ python manage.py makemigrations` (no need if migrations has been done and commit in github). It will create migration files, such as `0003_auto.py` in folder `{modulename}/migrations`
