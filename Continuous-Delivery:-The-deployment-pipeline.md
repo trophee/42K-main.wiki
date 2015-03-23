@@ -15,5 +15,9 @@
 www.codeship.com
 * Immutable infrastructures: http://blog.codeship.com/immutable-infrastructure/
 * Backwards compatibility
-* Zero downtime deployments: http://blog.codeship.com/zero-downtime-deployment/
-* 
+
+Zero downtime deployments ??
+* http://blog.codeship.com/zero-downtime-deployment/
+* http://www.hudku.com/blog/demystified-zero-downtime-with-amazon/
+* http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html
+
