@@ -25,21 +25,32 @@ Environment information
 * Input `Environment name`, `URL` and `description`
 
 Additional resources
-* Create an RDS DB instance (yes or no ??)
+* Create an RDS DB instance: Yes
 
 Configuration details
 * `instance type` = `t1.micro` (smallest instance for dev)
-* `EC2 key pair` = ?????
+* `EC2 key pair` = 42k ????? 
 * `email address` = `aws@42k.photos` (for notification)
 
 Root volume (boot device) ???
 
 Specify `Environment tags` ???
 
+`RDS configuration`: See next section
+
 Review and click `launch`
 
 
 ## Set up RDB
+
+* Snapshot: Select one
+* DB engine: `postgres` [engine version 9.3] !! ERROR
+* Instance class: `db.t1.micro` (smallest)
+* Allocation storage: `5 GB` (min)
+* Username: `master`
+* Password: `???`
+* Retention setting: `create snapshot`
+* Availability: `Single availability zone`
 
 ## Static files bucket
 
@@ -56,4 +67,7 @@ instance type
 ..
 
 ## Take DB snapshot
+Automatically / Just before deployment
+
+
  
