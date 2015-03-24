@@ -1,14 +1,20 @@
 # Testing 
 Unit tests + integration tests
 
+
+
+## Unit tests
+* Not set-up yet
+
+What to test:
+* Views
+* ..
+
 ####Coverage
 * Run coverage: `coverage run manage.py test -v 2`
 * Generate report in html: `coverage html`
 
-#### Unit tests
-* Not set-up yet
-
-#### Integration tests
+## Integration tests
 * Not set-up yet
 
 #### Articles
