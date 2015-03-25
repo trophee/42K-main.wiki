@@ -1,8 +1,6 @@
 # Testing 
 Unit tests + integration tests
 
-
-
 ## Unit tests
 * Not set-up yet
 
@@ -16,6 +14,9 @@ What to test:
 
 ## Integration tests
 * Not set-up yet
+
+## Run the tests
+* CodeShip
 
 #### Articles
 
