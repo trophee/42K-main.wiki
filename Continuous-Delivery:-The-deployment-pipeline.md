@@ -11,8 +11,36 @@
 
 
 ## CodeShip
-
 www.codeship.com
+
+* Linked with GitHub
+* Configure S3: Bucket access
+
+> {
+>   "Id": "Policy1427260807869",
+>   "Statement": [
+>     {
+>       "Sid": "Stmt1427259372972",
+>       "Action": [
+>         "s3:PutObject"
+>       ],
+>       "Effect": "Allow",
+>       "Resource": "arn:aws:s3:::42k-codeship/*",
+>       "Principal": {
+>         "AWS": [
+>           "arn:aws:iam::522415627570:user/codeship"
+>         ]
+>       }
+>     }
+>   ]
+> }
+
+* Configure EB Access
+
+
+
+
+## Articles
 * Immutable infrastructures: http://blog.codeship.com/immutable-infrastructure/
 * Backwards compatibility
 
