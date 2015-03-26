@@ -8,11 +8,17 @@
 
 ## Settings
 
-|App|42K|42K-STAGE|42K-DEV|
+|App|42K|42K-STAGE|42K-TEST|
 |---|---|---------|-------|
-|ID|..|1588869794693295|..|
-|SecretKey||||
-|Domains|www.42-k.com|stage.42-k.com|test.42-k.com and ??|
+|ID|..|1588869794693295|1586347994945475|
+|SecretKey||06**|9f**|
+|Domains|www.42-k.com|stage.42-k.com|test.42-k.com and localhost|
+
+Other settings?
+
+### Security
+Secret key in data-base, not encrypted ==> New version of library? 
+Accessible from admin console ==> Hide
 
 
 ### Test Apps for development and staging
