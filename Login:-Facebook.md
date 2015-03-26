@@ -17,8 +17,8 @@
 Other settings?
 
 ### Security
-Secret key in data-base, not encrypted ==> New version of library? 
-Accessible from admin console ==> Hide
+* Secret key in data-base, not encrypted ==> New version of library? 
+* Accessible from admin console ==> Hide (only set, not read)
 
 
 ### Test Apps for development and staging
