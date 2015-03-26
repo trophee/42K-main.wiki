@@ -27,3 +27,12 @@
 > else:
 
 >     DEBUG = True
+
+### Where to put the secret KEYS?
+
+https://docs.djangoproject.com/en/1.7/ref/settings/
+http://stackoverflow.com/questions/14786072/keep-secret-keys-out-with-environment-variables
+
+SECRET_KEY = os.environ["SOME_SECRET_KEY"]
+
+$ python -c 'import random; import string; print "".join([random.SystemRandom().choice(string.digits + string.letters + string.punctuation) for i in range(100)])'
