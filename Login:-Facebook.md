@@ -10,7 +10,7 @@
 
 |App|42K|42K-STAGE|42K-TEST|
 |---|---|---------|-------|
-|ID|..|1588869794693295|1586347994945475|
+|ID|1582734425306832|1588869794693295|1586347994945475|
 |SecretKey||06**|9f**|
 |Domains|www.42-k.com|stage.42-k.com|test.42-k.com and localhost|
 
@@ -21,7 +21,8 @@ Other settings?
 * Accessible from admin console ==> Hide (only set, not read)
 
 
-### Test Apps for development and staging
+### Test Apps for development: not working for localhost:8000
 * https://developers.facebook.com/docs/apps/test-apps
-(not working for localhost:8000)
+
+
 
