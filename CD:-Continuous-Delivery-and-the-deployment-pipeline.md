@@ -49,3 +49,6 @@ Zero downtime deployments ??
 * http://www.hudku.com/blog/demystified-zero-downtime-with-amazon/
 * http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html
 
+
+http://scottchacon.com/2011/08/31/github-flow.html
+http://blog.codeship.com/github-code-review/
