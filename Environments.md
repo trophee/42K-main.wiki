@@ -17,6 +17,25 @@
 | Stripe|Testing mode|Testing mode|Testing mode|Live Keys (need to apply for a verified account)|
 |Other??|||||
 
+### Configuration
+#### Environment variables
+
+Standard keys:
+* AWS_ACCESS_KEY_ID
+* AWS_SECRET_KEY
+
+Customs keys: (done)
+* DJANGO_SETTINGS_MODULE (set in .ebextensions/*.config: option_settings) 
+* PYTHONPATH (set in .ebextensions/*.config: option_settings) 
+* ENV_NAME (= PROD, STAGE or TEST)
+* DJANGO_SECRET_KEY 
+
+More to set-up: (not done)
+* STRIPE_SECRET_KEY = ? (test or live)
+* FACEBOOK_SECRET_KEY = ? (main app or test app's key)
+
+
+
 ### Set-up ?
 * In setting.py: 
 
@@ -33,6 +52,6 @@
 https://docs.djangoproject.com/en/1.7/ref/settings/
 http://stackoverflow.com/questions/14786072/keep-secret-keys-out-with-environment-variables
 
-SECRET_KEY = os.environ["SOME_SECRET_KEY"]
 
-$ python -c 'import random; import string; print "".join([random.SystemRandom().choice(string.digits + string.letters + string.punctuation) for i in range(100)])'
+* SECRET_KEY = os.environ["DJANGO_SECRET_KEY"]
+* How to generate a secret key: `$ python -c 'import random; import string; print "".join([random.SystemRandom().choice(string.digits + string.letters + string.punctuation) for i in range(100)])'`
