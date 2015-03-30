@@ -13,16 +13,18 @@
 ## DNS Config
 * https://console.aws.amazon.com/route53/
 
-In AWS S3, create a bucket named `42-k.com` (`Properties > Static website hosting > Redirect all requests to another host name`:  `www.42-k.com`
+In AWS S3, the bucket named `42-k.com` redirect to `www`: (`Properties > Static website hosting > Redirect all requests to another host name`:  `www.42-k.com`)
 
 In Route 53, Hosted zone: Create a new zone, for the domain name: `42-k.com`.
-* Name: **42-k.com**, Type: NS (4 name servers, automatically created)
+* Name: **42-k.com**, Type: NS (4 name servers, automatically created. Used in registrar cosn)
 * Name: **42-k.com**, Type: SOA (automatically created)
 
 Create new `Record set`:
 * Name: **42-k.com**, Type: A, Alias: Yes, Target: `s3-website-ap-southeast-1.amazonaws.com.` (i.e. the bucket endpoint for 42-k.com)
 * Name: **www.42-k.com**, Type: CNAME, Alias: No, Value: `42k-PROD.elasticbeanstalk.com` (i.e. the URL of the EB production environment)
 * Name: **stage.42-k.com**, Type: CNAME, Alias: No, Value: `42k-STAGE.elasticbeanstalk.com` (i.e. the URL of the EB staging environment)
+* Name: **test.42-k.com**, Type: CNAME, Alias: No, Value: `42k-TEST.elasticbeanstalk.com` (i.e. the URL of the EB testing environment)
+* Cf: _Environment_ wiki page
 
 Create new `Health Check` on `www.42-k.com:80` (optional)
 
