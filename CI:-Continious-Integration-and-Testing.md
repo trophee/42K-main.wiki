@@ -1,22 +1,37 @@
 # Testing 
-Unit tests + integration tests
+1. Code analysis
+1. Unit tests + integration tests
+1. Test Coverage
 
-## Unit tests
-* Not set-up yet
+
+### Check code
+* PyLint: run `pylint`
+
+### Unit tests
+* Django test framework: (Not set-up yet)
 
 What to test:
 * Views
-* ..
+* .. (to be defined)
+
+#### Test coverage
+* `coverage run manage.py test -v 2`
+* `coverage html`
 
 ####Coverage
 * Run coverage: `coverage run manage.py test -v 2`
 * Generate report in html: `coverage html`
 
-## Integration tests
-* Not set-up yet
+### Integration tests
+* (Not set-up yet)
 
-## Run the tests
-* CodeShip
+
+# Run the tests
+* Local (PyCharm?)
+* CodeShip (not set-up yet)
+
+
+***
 
 #### Articles
 
