@@ -12,9 +12,9 @@
 |ENV_NAME|none|TEST|STAGE|PROD| 
 |URL|localhost:8000|test.42k.com|stage.42-k.com|www.42-k.com|
 |Static files|||S3 bucket, collectstatic|
-|DB|Postgres Local (okay)||(need to duplicate production DB to stage DB frequently)|AWS RDB|
+|DB|Postgres Local|Postgres on AWS RDB|AWS RDB|AWS RDB|
 |Facebook|42K-DEV||42K-STAGE|42K|
-| Stripe|Testing mode|Testing mode|Testing mode|Live Keys (need to apply for a verified account)|
+| Stripe|Testing mode|Testing mode|Testing mode|Live mode|
 |Other??|||||
 
 ### Configuration
@@ -35,23 +35,17 @@ More to set-up: (not done)
 * FACEBOOK_SECRET_KEY = ? (main app or test app's key)
 
 
+#### In `settings.py`
+Example:
+* SECRET_KEY = os.environ["DJANGO_SECRET_KEY"]
 
-### Set-up ?
-* In setting.py: 
+#### KEYS Generation
 
-> if os.environ.get('ENV_NAME') == "PROD":
+* To generate a new key: `$ python -c 'import random; import string; print "".join([random.SystemRandom().choice(string.digits + string.letters + string.punctuation) for i in range(100)])'`
 
->     DEBUG = False
+***
 
-> else:
-
->     DEBUG = True
-
-### Where to put the secret KEYS?
+#### Articles
 
 https://docs.djangoproject.com/en/1.7/ref/settings/
 http://stackoverflow.com/questions/14786072/keep-secret-keys-out-with-environment-variables
-
-
-* SECRET_KEY = os.environ["DJANGO_SECRET_KEY"]
-* How to generate a secret key: `$ python -c 'import random; import string; print "".join([random.SystemRandom().choice(string.digits + string.letters + string.punctuation) for i in range(100)])'`
