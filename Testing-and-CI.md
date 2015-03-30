@@ -47,3 +47,8 @@ What to test:
 Tools to use:
 * Lettuce / Splinter ?
 * Mock ?
+
+#### Coding style:
+* https://www.python.org/dev/peps/pep-0008/
+(http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html)
+* http://google-styleguide.googlecode.com/svn/trunk/pyguide.html
