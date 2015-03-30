@@ -43,7 +43,10 @@ Example:
 
 * To generate a new key: `$ python -c 'import random; import string; print "".join([random.SystemRandom().choice(string.digits + string.letters + string.punctuation) for i in range(100)])'`
 
-***
+#### KEYS Problems
+
+* PAYMENT_VARIANTS (Stripe) secret Key appears in DEBUG infos
+* FACEBOOK secret Keys appears in Admin console
 
 #### Articles
 
