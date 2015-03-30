@@ -1,5 +1,8 @@
 # Stripe
 
+* django-payments
+
+
 ## Set-up
 
 ## Settings
