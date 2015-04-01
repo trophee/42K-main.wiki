@@ -52,10 +52,11 @@ Example:
 * PAYMENT_VARIANTS (Stripe) secret Key appears in DEBUG infos
 * FACEBOOK secret Keys appears in Admin console
 
-### AIM Config
-* Users: `django`, `42k-codeship`, __dev-name__
+### IAM Config
+* Console: https://42k.signin.aws.amazon.com/console
+* Users: `django`, `42k-codeship`, _dev-name_
 * Groups: Developers
-* Policies
+* Policies: 42K-S3-DevAndStage (give access to 4 buckets: `42k-static-test`, `42k-static-stage`, `42k-media-test` & `42k-media-stage`)
 
 ***
 
