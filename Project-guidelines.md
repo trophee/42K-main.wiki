@@ -16,6 +16,14 @@
 * Test-driven development: write Testing/Unit tests first
 
 
+***
+
+Article:
+
+* http://martinfowler.com/bliki/FeatureBranch.html
+* https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
+* http://nvie.com/posts/a-successful-git-branching-model/
+* https://github.com/affinitybridge/git-bpf/wiki/Branch-per-feature-process
 
 
 
