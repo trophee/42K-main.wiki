@@ -11,15 +11,15 @@
 |Machine|Local|AWS EB|AWS EB|AWS EB|AWS EB|
 |ENV_NAME|none|TEST|STAGE|PROD| 
 |URL|localhost:8000|test.42k.com|stage.42-k.com|www.42-k.com|
-|Static files|Local [1]|42k-static-test|42k-static-stage|42k-static|
-|Static files|?|42k-media-test|42k-media-stage|42k-media|
+|Static files|Local [1]|42k-static-test|42k-static-stage|42k-static-prod|
+|Static files|?|42k-media-test|42k-media-stage|42k-media-prod|
 |DB|Postgres Local|Postgres on AWS RDB|AWS RDB|AWS RDB|
 |Facebook|42K-DEV||42K-STAGE|42K|
 | Stripe|Testing mode|Testing mode|Testing mode|Live mode|
 |Other??|||||
 
-[1] Static files are served locally by django's runserver when DEBUG=True. (not working)
-[1] S3 bucket, collectstatic
+* [1] Static files are served locally by django's runserver when DEBUG=True. (not working)
+* [1] S3 bucket, collectstatic (not working)
 
 ### Configuration
 #### Environment variables
