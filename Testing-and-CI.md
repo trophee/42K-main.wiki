@@ -44,6 +44,8 @@ What to test:
 * http://roverdotcom.github.io/blog/2013/12/12/phantomjs-selenium-and-django-headless-browser-testing-for-the-rest-of-us/
 * http://blog.celerity.com/how-to-write-speedy-unit-tests-in-django-part-1-the-basics
 
+* Test view with Selenium: https://medium.com/@unary/django-views-automated-testing-with-selenium-d9df95bdc926
+
 Tools to use:
 * Lettuce / Splinter ?
 * Mock ?
