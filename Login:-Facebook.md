@@ -24,5 +24,8 @@ Other settings?
 ### Test Apps for development: not working for localhost:8000
 * https://developers.facebook.com/docs/apps/test-apps
 
+* add dev.42-k.com into etc/hosts files: `127.0.0.1 dev.42-k.com`
+* create test app in developer Facebook
+* add address in app domain
 
 
